@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.nirvanaajans.rota81",
+      "sha256_cert_fingerprints": [
+        "EC:B0:FD:A2:22:80:92:5C:79:C6:AC:D3:57:8D:52:39:A8:1B:E3:7D:43:3C:2E:0F:AD:A4:FB:E7:57:3D:92:76"
+      ]
+    }
+  }
+]
